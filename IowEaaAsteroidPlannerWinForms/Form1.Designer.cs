@@ -48,6 +48,7 @@ namespace IowEaaAsteroidPlannerWinForms
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             _grpOptions = new GroupBox();
             _tblOptions = new TableLayoutPanel();
             _numYear = new NumericUpDown();
@@ -370,6 +371,7 @@ namespace IowEaaAsteroidPlannerWinForms
             Controls.Add(_pnlStatus);
             Controls.Add(_pnlActions);
             Controls.Add(_grpOptions);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             MinimumSize = new Size(960, 600);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
